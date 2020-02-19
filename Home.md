@@ -70,7 +70,8 @@ Tools: ESRI Suite • ArcGIS Server Enterprise • ArcGIS Portal • ArcGIS Pro 
 Feature Manipulation Engine (FME) • Python • Visual Studio • P2E • Tobin • IHS Energy • JIRA • TFS • Basecamp • Toad • 
 Visio • IIS • SharePoint • Cygnet • Aries • Pardot • Salesforce
 
-**EDUCATION, CERTIFICATIONS & PROFESSIONAL DEVELOPMENT**	
+**EDUCATION, CERTIFICATIONS & PROFESSIONAL DEVELOPMENT**
+	
 Bachelor of Art (BA) in Organizational & Industrial Psychology • Texas Tech University • Lubbock, TX
 Certified Scrum Master (CSM)
 Agile Methodologies • Creating Strategic Value Through IT • Leadership Management • Strategic Leadership • Framework of Delivering Business Growth • Supply Chain Management
