@@ -34,7 +34,7 @@ Recruited to lead the company transition from an Energy industry publication ser
 •	Lead a full-scale operation creating web-based mapping, logistics, and financial products for the global Oil & Gas industry, Renewable Energy sectors, LNG operational facilities, pipelines, processing plants, and storage locations
 •	Manage development teams in Houston, London and India
 
-**EOG Resources** | Houston, TX	2010-2016
+**EOG Resources** | Houston, TX	2010-2016 |
 Director of Geographic Information Systems
 
 Reported to the Chief Information Officer and managed a $25M annual budget. Built and managed a multi-functional team focused on developing enterprise analytical and decision-support products with real-time satellite, drilling, and production data.
@@ -43,7 +43,7 @@ Reported to the Chief Information Officer and managed a $25M annual budget. Buil
 •	Led negotiations with software and data vendors to reduce costs for purchases of data and products and delivered $2.5M in additional savings by modifying core products to create customized capabilities across multiple teams
 •	Drove a 50% reduction in database update time, enhanced data quality and consistency, and increased process efficiencies by launching multi-server Oracle failover and ESRI spatial data replication technology 
 
-**BP** | Houston, TX	2009-2010
+**BP** | Houston, TX	2009-2010 |
 Project Manager / Lead Data Architect
 
 Reported directly to the CIO and managed a team of 15 personnel accountable for standardizing enterprise architecture and developing a central web-based data and mapping portal which improved access to mission-critical data.
@@ -51,12 +51,12 @@ Reported directly to the CIO and managed a team of 15 personnel accountable for 
 •	Secured the support of key stakeholders to develop a mobile application and alert system focused on environmental and worker safety
 •	Implemented a solution which utilized real-time data updates to enable a 70% decrease in downtime, expedited emergency response capabilities, and improved critical decision-making capabilities through improved data visibility
 
-**GTS Geotechnical Consulting** | Houston, TX	2007-2009
+**GTS Geotechnical Consulting** | Houston, TX	2007-2009 |
 Senior Project Manager
 
-Developed architectural strategy and infrastructure for the global spatial database engine (SDE) for Fortune 500 clients, including Chevron & ENI Petroleum. Managed multiple teams building customized application solutions for core exploration systems and led global data standardization efforts for high-level enterprise GIS solutions.
+Developed architectural strategy and infrastructure for the global spatial database engine (SDE) for Fortune 500 clients, including **Chevron & ENI Petroleum**. Managed multiple teams building customized application solutions for core exploration systems and led global data standardization efforts for high-level enterprise GIS solutions.
 
-**Anadarko Petroleum** | Houston, TX	2000-2007
+**Anadarko Petroleum** | Houston, TX	2000-2007 |
 Senior Advisor
 
 Served as database administrator for company’s exploration and production well databases.   Developed custom solutions using ESRI Technology including ArcGIS Server Product Suite.
