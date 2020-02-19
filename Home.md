@@ -44,7 +44,7 @@ Reported to the Chief Information Officer and managed a $25M annual budget. Buil
 •	Drove a 50% reduction in database update time, enhanced data quality and consistency, and increased process efficiencies by launching multi-server Oracle failover and ESRI spatial data replication technology 
 
 **BP** | Houston, TX	2009-2010 |
-Project Manager / Lead Data Architect
+Project Manager-Lead Data Architect
 
 Reported directly to the CIO and managed a team of 15 personnel accountable for standardizing enterprise architecture and developing a central web-based data and mapping portal which improved access to mission-critical data.
 •	Enhanced communications and mitigated the risk of environmental crisis through collaboration with global engineering, geoscience, and land teams to design and deploy the organization’s first enterprise GIS
