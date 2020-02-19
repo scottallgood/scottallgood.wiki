@@ -62,6 +62,7 @@ Senior Advisor
 Served as database administrator for company’s exploration and production well databases.   Developed custom solutions using ESRI Technology including ArcGIS Server Product Suite.
 
 **TECHNICAL KNOWLEDGE**
+
 Platforms: UNIX • Linux • Windows • Enterprise GIS
 Databases: Oracle • Access • SQL Server • NoSQL • AWS
 Data Standard Models:  PPDM • PODS 
