@@ -23,7 +23,7 @@ AREAS OF EXPERTISE
 
 PROFESSIONAL EXPERIENCE
 
-**Gulf Energy Information** | Austin, TX	2016-Present
+**Gulf Energy Information** | Austin, TX	2016-Present |
 Director of GIS Data Services & Product Development
 
 Recruited to lead the company transition from an Energy industry publication service to a data subscription platform solution. Built a Data Services team comprised of full-time, offshore, and contract employees developing ESRI products and database architecture. 
